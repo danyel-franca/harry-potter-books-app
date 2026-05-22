@@ -1,0 +1,55 @@
+<div class="app-container">
+  <div class="overlay"></div>
+
+  <div class="main-container container py-5 position-relative">
+    <div class="hero-section text-center mb-5">
+      <h1 class="main-title">Harry Potter Library</h1>
+
+      <p class="subtitle">Explore the magical collection of Harry Potter books</p>
+    </div>
+
+    <div class="row cards-row justify-content-center">
+      <div class="col-12 col-md-6 col-xl-4 d-flex" *ngFor="let livro of livros">
+        <div class="book-card">
+          <div class="book-image-container">
+            <img [src]="livro.cover" alt="{{ livro.title }}" class="book-cover" />
+
+            <div class="book-number">#{{ livro.number }}</div>
+          </div>
+
+          <div class="book-content">
+            <h2 class="book-title">
+              {{ livro.title }}
+            </h2>
+
+            <p class="book-original-title">
+              {{ livro.originalTitle }}
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="book-details">
+              <div class="detail-item">
+                <span class="detail-label"> Release Date </span>
+
+                <span class="detail-value">
+                  {{ livro.releaseDate }}
+                </span>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-label"> Pages </span>
+
+                <span class="detail-value">
+                  {{ livro.pages }}
+                </span>
+              </div>
+            </div>
+
+            <button class="details-button">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
