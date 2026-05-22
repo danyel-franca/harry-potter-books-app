@@ -1,59 +1,99 @@
-# HarryPotterBooksApp
+# Harry Potter Books App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.18.
+A modern Angular application developed to consume and display data from a Harry Potter Books API.
 
-## Development server
+This project was built to strengthen frontend development skills using Angular, API integration, component architecture, responsive design, and modern UI practices.
 
-To start a local development server, run:
+---
+
+## Overview
+
+The Harry Potter Books App is a responsive web application that displays information about the Harry Potter book collection through dynamic API consumption.
+
+The interface was designed with a modern and immersive visual experience, featuring responsive cards, smooth animations, and organized content presentation.
+
+---
+
+## Features
+
+- API data consumption with Angular
+- Dynamic rendering of books
+- Responsive card layout
+- Modern UI design
+- Hover animations
+- Responsive interface for desktop and mobile
+- Component-based architecture
+- External API integration
+
+---
+
+## Technologies Used
+
+### Frontend
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap 5
+
+### Concepts Applied
+- Component architecture
+- API consumption
+- Responsive design
+- Dynamic rendering
+- Modular structure
+
+---
+
+## Project Structure
 
 ```bash
-ng serve
+src/
+│
+├── app/
+│   ├── components/
+│   │   └── livros/
+│   │
+│   ├── models/
+│   │
+│   ├── services/
+│   │
+│   ├── environments/
+│   │
+│   ├── app.component.html
+│   ├── app.component.css
+│   └── app.component.ts
+│
+├── assets/
+│
+└── styles.css
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+# API Integration
+## The application consumes a Harry Potter Books API to dynamically display:
+- Book title
+- Original title
+- Cover image
+- Release date
+- Number of pages
+- Book number
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+# Learning Goals
+## This project was developed to practice:
+- Angular fundamentals
+- API consumption
+- Frontend architecture
+- Component organization
+- Responsive layouts
+- UI/UX concepts
+- Dynamic interfaces
+- Modern frontend development
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# Author
+Developed by Danyel França
